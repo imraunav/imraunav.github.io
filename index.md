@@ -7,7 +7,7 @@ layout: home
   <span>Senior Engineer at Bosch · Applied Computer Vision</span>
 </div>
 
-# Hi, I'm Raunav
+# Hi, I'm Raunav <span class="wave">👋</span>
 
 I'm a computer vision and machine learning engineer focused on **representation learning**, **signal processing**, and **first-principles machine learning**. Currently working on driver behavior modeling from trajectories and video perception at scale.
 
