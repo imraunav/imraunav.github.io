@@ -8,7 +8,7 @@ layout: home
     <span>Senior Engineer at Bosch · Applied Computer Vision</span>
   </div>
 
-  <h1>Hi, I'm Raunav</h1>
+  <h1>Hi, I'm Raunav <span class="wave">👋</span></h1>
 
   <p class="lead">Computer Vision & ML Engineer — Representation Learning, Signal Processing, First-Principles ML</p>
 

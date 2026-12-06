@@ -13,3 +13,7 @@
 ### 3. Agent Memory Store (`.agent-memory/`)
 - **Decision:** Maintain a dedicated hidden `.agent-memory/` directory with a topic-based index.
 - **Rationale:** Enables AI agents to quickly identify and reference specific repo facts, conventions, and past decisions without re-reading the entire codebase each time.
+
+### 4. Paper-sheet visual theme (sepia/brown)
+- **Decision:** Style the home page as a professional cream/sepia sheet of paper over a desk background, with a brown accent and a dark espresso variant for `prefers-color-scheme: dark`.
+- **Rationale:** Earlier iterations (sticker/neo-brutalist, pastel, slate-teal, forest green) were rejected as too loud, washed out, or lifeless. Keep the palette in the `:root` variables so colors can be changed in one place.
