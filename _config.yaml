@@ -1,15 +1,18 @@
 title: "Raunav Ghosh"
-description: "Computer Vision & ML Engineer"
+description: "Computer Vision & ML Engineer — Representation Learning, Signal Processing, First-Principles ML"
 url: "https://imraunav.github.io"
+baseurl: ""
 remote_theme: jekyll/minima
 plugins:
   - jekyll-remote-theme
-  # - jekyll-feed
   - jekyll-seo-tag
+  - jekyll-sitemap
 
 minima:
-  skin: auto   # Automatically matches visitor's OS dark/light setting
-  # Or use 'dark' to force dark mode permanently
+  skin: auto
+  social_links:
+    github: imraunav
+    linkedin: raunav
 
 sass:
   quiet_deps: true
@@ -17,8 +20,38 @@ sass:
     - import
     - color-functions
     - global-builtin
+  style: compressed
 
 exclude:
   - AGENTS.md
   - CLAUDE.md
   - .agent-memory/
+  - Gemfile
+  - Gemfile.lock
+  - node_modules/
+  - vendor/
+
+# SEO & Social
+author: "Raunav Ghosh"
+twitter:
+  username: ""
+  card: summary
+
+# Build settings
+markdown: kramdown
+highlighter: rouge
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+  syntax_highlighter_opts:
+    block:
+      line_numbers: false
+
+# Collections for future expansion
+collections:
+  projects:
+    output: true
+    permalink: /projects/:title/
+  writings:
+    output: true
+    permalink: /writings/:title/

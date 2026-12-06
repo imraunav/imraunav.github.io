@@ -108,13 +108,13 @@ h1, h2, h3 { font-family: var(--serif); color: var(--minima-heading-color); font
 a { text-underline-offset: 3px; text-decoration-thickness: 1px; }
 ::selection { background: var(--accent-soft); color: var(--minima-heading-color); }
 
-.post-content > h1:first-of-type {
+.post-content h1:first-of-type {
   font-size: clamp(2.2rem, 6vw, 3rem);
   line-height: 1.1;
   margin: 0.4rem 0 1.3rem;
   letter-spacing: -0.02em;
 }
-.post-content > h1:first-of-type::after {
+.post-content h1:first-of-type::after {
   content: "";
   display: block;
   width: 56px;
@@ -131,7 +131,14 @@ a { text-underline-offset: 3px; text-decoration-thickness: 1px; }
   50% { transform: rotate(8deg); }
 }
 
-.post-content > p { max-width: 64ch; }
+.hero { text-align: left; }
+.hero p { max-width: 64ch; }
+.hero .lead {
+  font-style: italic;
+  font-size: 1.05rem;
+  color: var(--minima-brand-color);
+  margin: -0.4rem 0 1rem;
+}
 .post-content strong {
   font-weight: 600;
   color: var(--minima-heading-color);
