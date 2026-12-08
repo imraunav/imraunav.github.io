@@ -2,6 +2,10 @@
    A cream page resting on a soft desk. Serif body, small sans labels,
    sepia-brown accent. Kept restrained and CV-like. */
 
+// A Sass variable, not a CSS custom property: the Sass 3.7 compiler used by
+// GitHub Pages cannot parse a data URI inside a custom property.
+$grain: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.40  0 0 0 0 0.27  0 0 0 0 0.13  0 0 0 0.06 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+
 :root {
   --desk: #dccdb2;
   --paper: #fbf3e1;
@@ -25,7 +29,6 @@
     0 14px 34px rgba(70, 45, 20, 0.18),
     0 7px 0 -3px var(--paper-edge),
     0 8px 2px -3px rgba(70, 45, 20, 0.16);
-  --grain: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.40  0 0 0 0 0.27  0 0 0 0 0.13  0 0 0 0.06 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
   --serif: Charter, "Bitstream Charter", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
   --sans: "Avenir Next", "Segoe UI", system-ui, -apple-system, Helvetica, Arial, sans-serif;
 }
@@ -59,7 +62,7 @@
 /* ---------- The desk and the sheet ---------- */
 body {
   background-color: var(--desk);
-  background-image: var(--grain);
+  background-image: $grain;
   color: var(--minima-text-color);
   font-family: var(--serif);
   font-size: 17px;
@@ -92,7 +95,7 @@ body {
   margin: 0 auto;
   padding: 3.2rem 3.6rem 3.4rem;
   background-color: var(--paper);
-  background-image: var(--grain);
+  background-image: $grain;
   border-top: 3px solid var(--accent);
   border-radius: 2px;
   box-shadow: var(--sheet-shadow);
