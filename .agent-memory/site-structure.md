@@ -13,5 +13,6 @@
 1. Header / Bio: Brief intro and profile links (GitHub, LinkedIn, Email).
 2. Experience: Reverse chronological career history with technical achievements.
 3. Education: Degree programs and institutions.
+3a. Publications: Peer-reviewed papers (`ul.experience-list.publication-list`, no logo column, so `.publication-list` resets the left margin). Added 2026-12-20 with the SPIE 2025 paper.
 4. Commented Templates: Commented HTML block for future "Key Projects" and "Technical Writeup" additions.
 5. Technical Toolkit: Core programming languages and frameworks.

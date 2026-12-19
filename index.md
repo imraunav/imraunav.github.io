@@ -12,7 +12,7 @@ layout: home
 
   <p class="lead">Computer Vision & ML Engineer — Representation Learning, Signal Processing, First-Principles ML</p>
 
-  <p>I'm a computer vision and machine learning engineer focused on <strong>representation learning</strong>, <strong>signal processing</strong>, and <strong>first-principles machine learning</strong>. Currently working on driver behavior modeling from trajectories and video perception at scale.</p>
+  <p>I'm a computer vision and machine learning engineer focused on <strong>representation learning</strong>, <strong>signal processing</strong>, and <strong>first-principles machine learning</strong>. Currently working on driver behavior modeling from trajectories and video perception at scale. I use AI-assisted development tools (GitHub Copilot, Claude Code) in my day-to-day engineering work.</p>
 
   <div class="social-pills">
     <a class="social-pill" href="https://github.com/imraunav" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
@@ -52,8 +52,10 @@ layout: home
 <ul class="experience-list">
   <li><strong>Self-Supervised Trajectory Representation:</strong> Designed self-supervised learning backbones leveraging DINO-style self-distillation and contrastive objectives to model joint ego- and surrounding-agent spatio-temporal dynamics.</li>
   <li><strong>Transformer-Based Kinematic Architecture:</strong> Implemented a pure Transformer backbone with Rotary Position Embeddings (RoPE) to encode multi-agent kinematic and positional state sequences across discrete timesteps into compact scenario embeddings.</li>
-  <li><strong>Large-Scale Scenario Mining & Retrieval:</strong> Built embedding-based retrieval pipelines to query across ~10,000 hours of unlabelled driving logs, evaluating scenario discovery using Recall@25 across safety-critical maneuvers (e.g., aggressive cut-ins, hard braking, lane changes, and unprotected turns).</li>
-  <li><strong>Automated Curation for Downstream AI:</strong> Structured embedding spaces that interface with vector indexing (Qdrant) to curate targeted corner-case datasets, feeding downstream behavioral prediction and Vision-Language-Action (VLA) modeling pipelines.</li>
+  <li><strong>Large-Scale Scenario Mining & Retrieval:</strong> Built embedding-based retrieval pipelines to query across ~10,000 hours of unlabelled driving logs, reaching ~70% Recall@30 on rare safety-critical maneuvers (e.g., cut-ins, lane changes, and unprotected left/right turns).</li>
+  <li><strong>Map-Based Scenario Tagging:</strong> Developed algorithms fusing OpenStreetMap road geometry with GPS track time series to automatically tag driving scenarios (highway ramps, intersections, left/right turns at intersections, intersection and non-intersection U-turns) at ≥90% precision.</li>
+  <li><strong>Automated Curation for Downstream AI:</strong> Structured embedding spaces used for vector search to curate targeted corner-case datasets, feeding downstream behavioral prediction and Vision-Language-Action (VLA) modeling pipelines.</li>
+  <li><strong>JEPA-Based Driving Policy (In Progress):</strong> Fine-tuning a Drive-JEPA-style driving model with an 80M-parameter V-JEPA 2.1 ViT backbone, approaching the published results on the NAVSIM v2 benchmark.</li>
   <li><strong>Multimodal Perception (In Progress):</strong> Developing video-based representation learning to enable cross-modal retrieval aligning temporal trajectories with visual scene dynamics.</li>
 </ul>
 
@@ -126,6 +128,19 @@ layout: home
 
 <h2 class="section-heading">
   <span class="section-icon" aria-hidden="true">
+    <svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg>
+  </span>
+  <span>Publications</span>
+</h2>
+
+<ul class="experience-list publication-list">
+  <li><a href="https://doi.org/10.1117/12.3055597" target="_blank" rel="noopener noreferrer"><strong>Learning-based material preserving dual energy X-ray image super resolution</strong></a><br>
+  <strong>Raunav Ghosh</strong>, Renu Rameshan, Arnav Bhavsar<br>
+  <em>Proc. SPIE 13464, Pattern Recognition and Prediction XXXVI</em>, 134640Y, May 2025</li>
+</ul>
+
+<h2 class="section-heading">
+  <span class="section-icon" aria-hidden="true">
     <svg viewBox="0 0 24 24"><polyline points="4 17 10 11 4 5"></polyline><line x1="12" y1="19" x2="20" y2="19"></line></svg>
   </span>
   <span>Technical Toolkit</span>
@@ -152,6 +167,14 @@ layout: home
 </div>
 
 <div class="skill-category">
+  <div class="skill-label">AI-Assisted Development</div>
+  <div class="skill-tags">
+    <span class="skill-tag">GitHub Copilot</span>
+    <span class="skill-tag">Claude Code</span>
+  </div>
+</div>
+
+<div class="skill-category">
   <div class="skill-label">ML & CV</div>
   <div class="skill-tags">
     <span class="skill-tag">Self-Supervised Learning</span>
@@ -159,17 +182,6 @@ layout: home
     <span class="skill-tag">Contrastive Learning</span>
     <span class="skill-tag">Representation Learning</span>
     <span class="skill-tag">Video Perception</span>
-  </div>
-</div>
-
-<div class="skill-category">
-  <div class="skill-label">Infrastructure & Tools</div>
-  <div class="skill-tags">
-    <span class="skill-tag">Qdrant</span>
-    <span class="skill-tag">ONNX</span>
-    <span class="skill-tag">TensorRT</span>
-    <span class="skill-tag">Kubernetes</span>
-    <span class="skill-tag">CI/CD</span>
   </div>
 </div>
 
